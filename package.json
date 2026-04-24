@@ -1,0 +1,17 @@
+{
+  "name": "qinglong-script-converter",
+  "version": "1.0.0",
+  "description": "Convert Windows/Linux scripts to Qinglong platform compatible format",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "keywords": [
+    "qinglong",
+    "script",
+    "converter"
+  ],
+  "author": "",
+  "license": "MIT"
+}
